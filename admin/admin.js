@@ -61,7 +61,7 @@
 
   function start() {
     $('login').hidden = true; $('app').hidden = false;
-    Promise.all([getDoc('qn:list'), getDoc('settings')]).then(function (r) { qlist = r[0] || []; settings = r[1] || {}; cur = qlist[0] && qlist[0].id; return loadQ(); }).then(render);
+    Promise.all([getDoc('qn:list'), getDoc('settings')]).then(function (r) { qlist = r[0] || []; settings = r[1] || {}; cur = qlist[0] && qlist[0].id; return loadQ(); }).then(render).catch(function () { if (token) flash('Could not load your content. Try signing in again.', true); });
   }
   function loadQ() {
     if (!cur) { sc = null; tx = {}; return Promise.resolve(); }

@@ -1,3 +1,4 @@
+[hidden] { display: none !important; }
 .adm { background: var(--surface); min-height: 100vh; }
 .adm-login { display: grid; place-items: center; min-height: 100vh; padding: 1rem; }
 .adm-card { background: var(--bg); padding: 2rem; border-radius: 12px; width: min(26rem, 100%); box-shadow: 0 6px 30px rgba(42,32,26,.1); }
