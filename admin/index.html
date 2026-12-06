@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Site manager – Wuwei</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body class="adm">
+<div id="login" class="adm-login">
+  <form id="loginForm" class="adm-card" novalidate>
+    <h1>Site manager</h1>
+    <p class="muted">Sign in to change your questions, advice, prices and access codes.</p>
+    <div class="field"><label for="u">Username</label><input class="input" id="u" autocomplete="username"></div>
+    <div class="field"><label for="p">Password</label><input class="input" id="p" type="password" autocomplete="current-password"></div>
+    <p class="error" id="loginMsg" role="alert"></p>
+    <button class="btn" type="submit">Sign in</button>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="adm-top"><strong>Wuwei site manager</strong><span id="saveState" class="small" role="status"></span><button class="btn btn-alt" id="logout" type="button">Sign out</button></header>
+  <div class="adm-body">
+    <nav class="adm-nav" id="nav" aria-label="Sections"></nav>
+    <main class="adm-main" id="main"></main>
+  </div>
+</div>
+<script src="../assets/js/config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
