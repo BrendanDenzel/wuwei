@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+# Replace with your real address
+Sitemap: https://YOUR-DOMAIN.example/sitemap.xml

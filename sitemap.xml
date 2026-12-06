@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://YOUR-DOMAIN.example/</loc></url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/en/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/zh-hant/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/zh-hans/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/en/quiz/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/zh-hant/quiz/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/zh-hans/quiz/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/en/contact/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/zh-hant/contact/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/zh-hans/contact/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/en/privacy/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/zh-hant/privacy/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/zh-hans/privacy/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/en/terms/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/zh-hant/terms/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/zh-hans/terms/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://YOUR-DOMAIN.example/zh-hans/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/"/>
+  </url>
+</urlset>

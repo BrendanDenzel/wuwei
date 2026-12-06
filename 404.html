@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+/* GitHub Pages serves this file at any missing address, so links must not depend on the current folder.
+   SITE_BASE is "/" for a custom domain or a user site. For a project site at
+   https://name.github.io/repo-name/ change it to "/repo-name/" */
+var SITE_BASE = '/';
+(function () {
+  var l = location;
+  if (l.protocol === 'http:' && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(l.hostname)) { l.replace('https:' + l.href.slice(5)); return; }
+  document.write('<base href="' + l.origin + SITE_BASE + '">');
+  document.documentElement.className += ' js';
+})();
+</script>
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found – Wuwei</title>
+<meta name="description" content="This page does not exist. Go back to the Wuwei home page.">
+<meta name="theme-color" content="#FBF7F1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<main class="wrap notfound">
+  <section data-404="en">
+    <h1>Page not found</h1>
+    <p class="lead">The page you are looking for does not exist or has moved.</p>
+    <p class="actions"><a class="btn" href="en/">Go to the home page</a></p>
+  </section>
+
+  <!-- TODO: translate the two sections below. The script shows the one that matches the address -->
+  <section data-404="zh-hant" hidden lang="zh-Hant">
+    <h1>Page not found</h1>
+    <p class="lead">The page you are looking for does not exist or has moved.</p>
+    <p class="actions"><a class="btn" href="zh-hant/">Go to the home page</a></p>
+  </section>
+
+  <section data-404="zh-hans" hidden lang="zh-Hans">
+    <h1>Page not found</h1>
+    <p class="lead">The page you are looking for does not exist or has moved.</p>
+    <p class="actions"><a class="btn" href="zh-hans/">Go to the home page</a></p>
+  </section>
+</main>
+
+<script>
+(function () {
+  var path = location.pathname.slice(SITE_BASE.length).split('/')[0];
+  var which = (path === 'zh-hant' || path === 'zh-hans') ? path : 'en';
+  document.querySelectorAll('[data-404]').forEach(function (s) {
+    s.hidden = s.getAttribute('data-404') !== which;
+  });
+})();
+</script>
+</body>
+</html>
