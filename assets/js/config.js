@@ -9,8 +9,8 @@ window.WUWEI = {
 
   // Contact form. Web3Forms: endpoint 'https://api.web3forms.com/submit' plus its public access key.
   // Formspree: endpoint 'https://formspree.io/f/yourformid' and leave formAccessKey empty.
-  formEndpoint: '',
-  formAccessKey: '',
+  formEndpoint: 'https://api.web3forms.com/submit',
+  formAccessKey: '7fc5cf1a-642c-4afa-80c2-4b48945b608c',
 
   // Trial unlock. This is the SHA-256 of the code FAMILY. It is visible to anyone who
   // views the source, so treat it as a trial only. For real payments, set unlockEndpoint.
