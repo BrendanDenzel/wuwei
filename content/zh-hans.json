@@ -1,328 +1,328 @@
 {
  "ui": {
-  "instruction": "",
-  "question_of": "",
-  "back": "",
-  "next": "",
-  "finish": "",
-  "load_error": "",
-  "result_title": "",
-  "primary": "",
-  "secondary": "",
-  "stars_label": "",
-  "scores_title": "",
-  "radar_label": "",
-  "none_title": "",
-  "none_text": "",
-  "aroma_title": "",
-  "aroma_direction": "",
-  "aroma_oils": "",
-  "aroma_usage": "",
-  "aroma_cautions": "",
-  "general_caution": "",
-  "blend_title": "",
-  "blend_lead": "",
-  "blend_support": "",
-  "blend_ratio": "",
-  "blend_carrier": "",
-  "blend_method": "",
-  "drops": "",
-  "diet_title": "",
-  "diet_favor": "",
-  "diet_limit": "",
-  "yoga_title": "",
-  "yoga_type": "",
-  "yoga_time": "",
-  "yoga_freq": "",
-  "tips_title": "",
-  "retake": "",
-  "unlock_title": "",
-  "unlock_text": "",
-  "unlock_label": "",
-  "unlock_button": "",
-  "unlock_get": "",
-  "unlock_bad": "",
-  "unlock_error": "",
-  "unlock_empty": "",
-  "unlock_done": "",
-  "yes": "",
-  "no": "",
-  "pick_one": "",
-  "pick_many": "",
-  "pay_title": "",
-  "pay_text": "",
-  "pay_button": "",
-  "pay_wait": "",
-  "pay_error": "",
-  "have_code": "",
-  "paid_check": "",
-  "paid_fail": "",
-  "code_title": "",
-  "code_text": "",
-  "copy": "",
-  "copied": "",
-  "view_saved": "",
-  "saved_results": "",
-  "free_label": "",
-  "locked_label": "",
-  "code_empty": ""
+  "instruction": "请根据过去一个月的情况为每项描述评分",
+  "question_of": "第 {n} 题，共 {total} 题",
+  "back": "上一步",
+  "next": "下一步",
+  "finish": "查看我的结果",
+  "load_error": "无法加载评估，请刷新页面",
+  "result_title": "你的结果",
+  "primary": "主要体质类型",
+  "secondary": "次要倾向",
+  "stars_label": "{n} / 5",
+  "scores_title": "四种体质类型",
+  "radar_label": "四种体质得分的雷达图",
+  "none_title": "未发现明显的体质类型",
+  "none_text": "所有答案均为零，因此没有突出的体质类型。如果这与你的感受不符，请重新进行评估",
+  "aroma_title": "芳香疗法方向",
+  "aroma_direction": "方向",
+  "aroma_oils": "推荐精油",
+  "aroma_usage": "使用方法",
+  "aroma_cautions": "注意事项",
+  "general_caution": "精油须用基础油稀释，先在小块皮肤上测试，并避免接触眼睛及远离儿童。如果你正在怀孕、哺乳或患有疾病，请先咨询健康专业人士",
+  "blend_title": "专业精油调配",
+  "blend_lead": "主调精油",
+  "blend_support": "辅助精油",
+  "blend_ratio": "比例",
+  "blend_carrier": "稀释",
+  "blend_method": "方法",
+  "drops": "滴",
+  "diet_title": "滋养饮食",
+  "diet_favor": "宜多吃的食物",
+  "diet_limit": "宜少吃的食物",
+  "yoga_title": "瑜伽",
+  "yoga_type": "类型",
+  "yoga_time": "时间",
+  "yoga_freq": "频率",
+  "tips_title": "日常生活小贴士",
+  "retake": "重新进行评估",
+  "unlock_title": "解锁完整指南",
+  "unlock_text": "输入你的访问码，即可查看适合你体质类型的完整指南",
+  "unlock_label": "访问码",
+  "unlock_button": "解锁",
+  "unlock_get": "咨询如何获取访问码",
+  "unlock_bad": "此访问码无效，请检查后再试一次",
+  "unlock_error": "目前无法验证访问码，请稍后再试",
+  "unlock_empty": "请输入你的访问码",
+  "unlock_done": "已解锁",
+  "yes": "是",
+  "no": "否",
+  "pick_one": "请选择一项",
+  "pick_many": "请选择所有适用的项目",
+  "pay_title": "解锁完整指南",
+  "pay_text": "你的体质类型是免费的。支付 {price} 即可同时获得芳香疗法方向、精油调配、滋养饮食、瑜伽计划及日常小贴士。你可随时使用访问码回来查看，无需注册账户",
+  "pay_button": "以 {price} 解锁",
+  "pay_wait": "正在前往安全结账页面",
+  "pay_error": "无法开始结账，请稍后再试",
+  "have_code": "我已有访问码",
+  "paid_check": "正在确认你的付款",
+  "paid_fail": "我们暂时无法确认你的付款。如果你已被扣款，请等待一分钟后重新加载此页面，或与我们联系",
+  "code_title": "你的访问码",
+  "code_text": "请保管好此访问码。你可随时在任何设备的评估页面输入此码，重新查看你的结果",
+  "copy": "复制访问码",
+  "copied": "已复制",
+  "view_saved": "查看我已保存的结果",
+  "saved_results": "你已保存的结果",
+  "free_label": "免费",
+  "locked_label": "已包含于你的访问码",
+  "code_empty": "此访问码尚无已保存的结果。请先进行评估，然后在结果页面输入你的访问码"
  },
  "scale": [
-  "",
-  "",
-  "",
-  "",
-  "",
-  ""
+  "完全没有",
+  "偶尔",
+  "轻微",
+  "中等",
+  "严重",
+  "极度严重"
  ],
  "questions": [
   {
-   "text": ""
+   "text": "当我感到压力或情绪激动时，特别渴望高热量食物"
   },
   {
-   "text": ""
+   "text": "我吃得不特别多，却很容易发胖"
   },
   {
-   "text": ""
+   "text": "我喜爱甜食、精制淀粉或油炸食物，而且下腹部有柔软丰厚的脂肪（“游泳圈”）"
   },
   {
-   "text": ""
+   "text": "我食量很大，很少有饱足感，并且特别偏爱浓腻、油炸或煎炒的食物"
   },
   {
-   "text": ""
+   "text": "我经常感到胸闷、烦躁或焦虑。女性：经前明显胀气或体重增加"
   },
   {
-   "text": ""
+   "text": "我的肌肉感觉松软，容易疲倦，四肢感觉沉重，尤其是在早上"
   },
   {
-   "text": ""
+   "text": "我的大便经常稀烂或黏滞，或身体感觉沉重、排泄不畅"
   },
   {
-   "text": ""
+   "text": "我经常感到燥热，渴望冷饮，并且有口臭或经常便秘"
   },
   {
-   "text": ""
+   "text": "脂肪主要堆积在我的腰部和腹部，而且我的睡眠质量经常不佳"
   },
   {
-   "text": ""
+   "text": "我的舌头边缘有齿痕，舌苔看起来厚而白"
   },
   {
-   "text": ""
+   "text": "我的双腿在下午或晚上会肿胀，用手指按压皮肤后回弹缓慢"
   },
   {
-   "text": ""
+   "text": "我的体格壮实，上腹部的脂肪摸起来结实"
   }
  ],
  "patterns": {
   "liver": {
-   "name": "",
-   "short": "",
-   "summary": "",
-   "focus": "",
+   "name": "肝气郁结",
+   "short": "肝气",
+   "summary": "压力和情绪往往主导你的饮食和体重。紧张情绪不断积累，食物便成为宣泄的出口",
+   "focus": "压力激素与情绪性进食",
    "aroma": {
-    "direction": "",
+    "direction": "具舒缓、提振心情作用的香气，帮助紧绷感疏通并平复",
     "oils": [
-     "",
-     "",
-     ""
+     "佛手柑",
+     "薰衣草",
+     "天竺葵"
     ],
-    "usage": "",
-    "cautions": ""
+    "usage": "晚上扩香 20 至 30 分钟，或用基础油稀释后，滴数滴于温水浴中",
+    "cautions": "普通佛手柑可能使皮肤对阳光敏感。请选用不含佛手柑内酯的类型，或在涂抹后 12 小时内避免该处皮肤晒太阳"
    },
    "blend": {
-    "lead": "",
+    "lead": "佛手柑",
     "lead_drops": 8,
-    "support": "",
+    "support": "薰衣草",
     "support_drops": 4,
-    "carrier": "",
-    "method": "",
+    "carrier": "共 12 滴精油加入 30 毫升基础油，约 2% 稀释浓度",
+    "method": "取少量按摩胸部、肩膀和上背部，每天一至两次",
     "media": ""
    },
    "diet": {
-    "intro": "",
+    "intro": "多吃清淡新鲜、有助消化运行的食物，并定时进食，而不是因压力而进食",
     "favor": [
-     "",
-     "",
-     "",
-     ""
+     "陈皮茶",
+     "白萝卜和叶菜类",
+     "茉莉花茶或绿茶",
+     "少量酸味水果"
     ],
     "limit": [
-     "",
-     "",
-     "",
-     ""
+     "油腻的油炸食物",
+     "深夜大餐",
+     "酒精",
+     "在压力下吃的甜食零食"
     ],
     "media": ""
    },
    "yoga": {
-    "type": "",
-    "time": "",
-    "frequency": "",
+    "type": "加入扭转及开髋动作的轻柔流动瑜伽",
+    "time": "20 至 30 分钟",
+    "frequency": "每周 3 至 4 次",
     "media": ""
    },
    "tips": [
-    "",
-    "",
-    ""
+    "在一天中压力最大的时段之后，散步十分钟",
+    "感到紧张时，进食前先停下来缓慢呼吸一分钟",
+    "保持规律的就寝时间，以稳定压力和食欲"
    ]
   },
   "spleen": {
-   "name": "",
-   "short": "",
-   "summary": "",
-   "focus": "",
+   "name": "脾虚",
+   "short": "脾",
+   "summary": "你的身体将食物转化为能量的速度较慢，所以容易疲倦，即使吃得不多也会发胖",
+   "focus": "新陈代谢缓慢与肌肉量偏低",
    "aroma": {
-    "direction": "",
+    "direction": "温暖、温和提振精神的香气，有助消化并维持稳定的能量",
     "oils": [
-     "",
-     "",
-     ""
+     "甜橙",
+     "罗马洋甘菊",
+     "小豆蔻"
     ],
-    "usage": "",
-    "cautions": ""
+    "usage": "早上扩香，或将稀释后的调和油于饭后以顺时针方向涂抹按摩腹部",
+    "cautions": "对菊科植物过敏的人使用罗马洋甘菊可能会引起过敏反应"
    },
    "blend": {
-    "lead": "",
+    "lead": "甜橙",
     "lead_drops": 9,
-    "support": "",
+    "support": "罗马洋甘菊",
     "support_drops": 3,
-    "carrier": "",
-    "method": "",
+    "carrier": "共 12 滴精油加入 30 毫升基础油，约 2% 稀释浓度",
+    "method": "正餐后以顺时针方向按摩腹部两分钟",
     "media": ""
    },
    "diet": {
-    "intro": "",
+    "intro": "选择温热、煮熟、易于消化的食物，并摄取足够的蛋白质以支持肌肉",
     "favor": [
-     "",
-     "",
-     "",
-     "",
-     ""
+     "温热的粥和煮熟的谷物",
+     "山药和南瓜",
+     "小米",
+     "姜茶",
+     "鸡蛋、鱼或豆腐"
     ],
     "limit": [
-     "",
-     "",
-     "",
-     ""
+     "冰冻饮品",
+     "大量生冷沙拉",
+     "不吃正餐",
+     "含糖饮品"
     ],
     "media": ""
    },
    "yoga": {
-    "type": "",
-    "time": "",
-    "frequency": "",
+    "type": "站立式力量体式及核心训练",
+    "time": "30 分钟",
+    "frequency": "每周 3 次",
     "media": ""
    },
    "tips": [
-    "",
-    "",
-    ""
+    "要吃早餐，并在一天中较早的时间吃最丰盛的一餐",
+    "每周增加两次短时间的力量训练，以保护肌肉",
+    "用餐时坐直，并细嚼慢咽"
    ]
   },
   "damp": {
-   "name": "",
-   "short": "",
-   "summary": "",
-   "focus": "",
+   "name": "痰湿阻滞",
+   "short": "痰湿",
+   "summary": "身体沉重、消化迟缓和脂肪松软，表明体内水液和糖分未能被有效代谢清除",
+   "focus": "慢性炎症与胰岛素抵抗",
    "aroma": {
-    "direction": "",
+    "direction": "清新、具干爽感的香气，帮助身体感觉更轻盈清爽",
     "oils": [
-     "",
-     "",
-     ""
+     "丝柏",
+     "葡萄柚",
+     "杜松浆果"
     ],
-    "usage": "",
-    "cautions": ""
+    "usage": "白天扩香，或将稀释后的调和油于沐浴后以向上推按的手法涂抹双腿",
+    "cautions": "怀孕期间避免使用杜松浆果。冷压葡萄柚可能使皮肤对阳光敏感"
    },
    "blend": {
-    "lead": "",
+    "lead": "丝柏",
     "lead_drops": 8,
-    "support": "",
+    "support": "葡萄柚",
     "support_drops": 4,
-    "carrier": "",
-    "method": "",
+    "carrier": "共 12 滴精油加入 30 毫升基础油，约 2% 稀释浓度",
+    "method": "每天晚上以向上推按的手法按摩双腿和腹部一次",
     "media": ""
    },
    "diet": {
-    "intro": "",
+    "intro": "保持饮食简单清淡，并减少甜、油腻或精制的食物",
     "favor": [
-     "",
-     "",
-     "",
-     "",
-     ""
+     "薏米",
+     "冬瓜",
+     "绿色蔬菜",
+     "豆类和小扁豆",
+     "温热的草本茶"
     ],
     "limit": [
-     "",
-     "",
-     "",
-     ""
+     "甜食和含糖饮品",
+     "油炸食物",
+     "白面包和精制淀粉",
+     "含大量乳制品的甜点"
     ],
     "media": ""
    },
    "yoga": {
-    "type": "",
-    "time": "",
-    "frequency": "",
+    "type": "能温和提升心率的动态流动瑜伽",
+    "time": "30 至 40 分钟",
+    "frequency": "每周 4 次",
     "media": ""
    },
    "tips": [
-    "",
-    "",
-    ""
+    "饭后步行 15 分钟",
+    "每天用水或无糖茶替换一杯含糖饮品",
+    "如果双腿肿胀，晚上将双腿靠墙抬高五分钟"
    ]
   },
   "heat": {
-   "name": "",
-   "short": "",
-   "summary": "",
-   "focus": "",
+   "name": "胃热夹湿",
+   "short": "胃热",
+   "summary": "食欲旺盛及偏爱浓腻食物，表明消化系统积聚过多热气，属于实证",
+   "focus": "食欲过盛",
    "aroma": {
-    "direction": "",
+    "direction": "清凉、清爽的香气，帮助平复食欲并安抚消化系统",
     "oils": [
-     "",
-     "",
-     ""
+     "薄荷",
+     "薰衣草",
+     "香蜂草"
     ],
-    "usage": "",
-    "cautions": ""
+    "usage": "进食前从纸巾上吸闻香气，或在下午食欲上升时扩香",
+    "cautions": "请勿将薄荷涂抹于幼童的脸部或其附近。避免接触眼睛"
    },
    "blend": {
-    "lead": "",
+    "lead": "薄荷",
     "lead_drops": 6,
-    "support": "",
+    "support": "薰衣草",
     "support_drops": 3,
-    "carrier": "",
-    "method": "",
+    "carrier": "共 9 滴精油加入 30 毫升基础油，约 1.5% 稀释浓度",
+    "method": "每天取少量涂抹于上腹部及后颈一次",
     "media": ""
    },
    "diet": {
-    "intro": "",
+    "intro": "多吃清凉清淡的食物并放慢进食速度，将浓腻食物作为偶尔的选择",
     "favor": [
-     "",
-     "",
-     "",
-     "",
-     ""
+     "绿豆",
+     "黄瓜",
+     "梨",
+     "叶菜类",
+     "薏米茶或菊花茶"
     ],
     "limit": [
-     "",
-     "",
-     "",
-     ""
+     "油炸及煎炒食物",
+     "非常辛辣的菜肴",
+     "酒精",
+     "深夜的大餐"
     ],
     "media": ""
    },
    "yoga": {
-    "type": "",
-    "time": "",
-    "frequency": "",
+    "type": "清凉、节奏缓慢并配合长呼气的体式",
+    "time": "25 至 30 分钟",
+    "frequency": "每周 3 至 4 次",
     "media": ""
    },
    "tips": [
-    "",
-    "",
-    ""
+    "以汤或蔬菜开始用餐，以放慢进食速度",
+    "每口之间放下叉子",
+    "当渴望进食时，先喝一杯水，然后等待十分钟"
    ]
   }
  }
