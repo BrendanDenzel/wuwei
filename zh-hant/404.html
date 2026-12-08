@@ -1,0 +1,89 @@
+<!-- TODO: translate the visible text in the main section and the title below. Navigation and footer already match the home page. -->
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<script>
+/* Force HTTPS (skips localhost) and mark that JavaScript is available */
+(function () {
+  var l = location;
+  if (l.protocol === 'http:' && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(l.hostname)) { l.replace('https:' + l.href.slice(5)); }
+  document.documentElement.className += ' js';
+})();
+</script>
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>找不到該頁面 – 體質錦囊</title>
+<meta name="description" content="This page does not exist. Go back to the home page.">
+<meta name="theme-color" content="#FBF7F1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+<a class="skip" href="#main">跳至內容</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="./">體質錦囊</a>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="quiz/">評估</a>
+      <a href="contact/">聯絡我們</a>
+    </nav>
+    <div class="header-tools">
+      <details class="lang-menu">
+        <summary aria-label="Language"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>繁體中文</span></summary>
+        <ul>
+          <li><a lang="en" hreflang="en" href="../en/404.html" data-lang="en">English</a></li>
+          <li><a lang="zh-Hant" hreflang="zh-Hant" href="../zh-hant/404.html" data-lang="zh-hant" aria-current="true">繁體中文</a></li>
+          <li><a lang="zh-Hans" hreflang="zh-Hans" href="../zh-hans/404.html" data-lang="zh-hans">简体中文</a></li>
+        </ul>
+      </details>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">選單</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap notfound">
+  <h1>找不到該頁面</h1>
+  <p class="lead">您要找的頁面不存在或已移至其他位置。</p>
+  <p class="actions"><a class="btn" href="./">前往首頁</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-main">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="./">體質錦囊</a>
+        <p class="disclaimer">僅供自我了解及調整生活方式之用。不能取代醫療診斷或治療。</p>
+      </div>
+      <nav aria-label="Legal">
+      <a href="privacy/">隱私權</a>
+      <a href="terms/">條款</a>
+      <a href="contact/">聯絡我們</a>
+      <button type="button" class="link-btn" data-cookie-settings>Cookie 設定</button>
+    </nav>
+    </div>
+  </div>
+  <div class="footer-base">
+    <div class="wrap"><p class="small">© 2026 體質錦囊</p></div>
+  </div>
+</footer>
+
+<div class="consent" id="consent" role="dialog" aria-labelledby="consent-title" aria-describedby="consent-text" hidden>
+  <div class="wrap consent-in">
+    <div>
+      <p class="consent-title" id="consent-title">Cookie 與儲存空間</p>
+      <p id="consent-text">除非您同意，否則僅會使用必要的儲存空間。同意後將允許進行匿名統計。<a href="privacy/">閱讀隱私權政策</a></p>
+    </div>
+    <div class="consent-actions">
+      <button type="button" class="btn" data-consent="all">接受</button>
+      <button type="button" class="btn btn-alt" data-consent="essential">拒絕</button>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/config.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
