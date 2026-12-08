@@ -1,0 +1,329 @@
+{
+ "ui": {
+  "instruction": "Rate each statement based on the past month",
+  "question_of": "Question {n} of {total}",
+  "back": "Back",
+  "next": "Next",
+  "finish": "See my results",
+  "load_error": "The assessment could not load. Please refresh the page",
+  "result_title": "Your results",
+  "primary": "Primary pattern",
+  "secondary": "Secondary tendency",
+  "stars_label": "{n} of 5",
+  "scores_title": "All four patterns",
+  "radar_label": "Radar chart of your four pattern scores",
+  "none_title": "No strong pattern found",
+  "none_text": "Every answer was zero, so no pattern stands out. If this does not match how you feel, retake the assessment",
+  "aroma_title": "Aromatherapy direction",
+  "aroma_direction": "Direction",
+  "aroma_oils": "Recommended oils",
+  "aroma_usage": "How to use",
+  "aroma_cautions": "Cautions",
+  "general_caution": "Dilute essential oils in a carrier oil, test a small patch of skin first, and keep them away from eyes and children. Check with a health professional first if you are pregnant, nursing or managing a medical condition",
+  "blend_title": "Professional essential oil blend",
+  "blend_lead": "Lead oil",
+  "blend_support": "Supporting oil",
+  "blend_ratio": "Ratio",
+  "blend_carrier": "Dilution",
+  "blend_method": "Method",
+  "drops": "drops",
+  "diet_title": "Nourishing diet",
+  "diet_favor": "Foods to favor",
+  "diet_limit": "Foods to limit",
+  "yoga_title": "Yoga",
+  "yoga_type": "Type",
+  "yoga_time": "Time",
+  "yoga_freq": "Frequency",
+  "tips_title": "Daily lifestyle tips",
+  "retake": "Retake the assessment",
+  "unlock_title": "Unlock your full guidance",
+  "unlock_text": "Enter your access code to see the full guidance for your pattern",
+  "unlock_label": "Access code",
+  "unlock_button": "Unlock",
+  "unlock_get": "Ask how to get a code",
+  "unlock_bad": "That code is not valid. Check it and try again",
+  "unlock_error": "The code could not be checked right now. Please try again later",
+  "unlock_empty": "Enter your access code",
+  "unlock_done": "Unlocked",
+  "yes": "Yes",
+  "no": "No",
+  "pick_one": "Choose one",
+  "pick_many": "Choose all that apply",
+  "pay_title": "Unlock your full guidance",
+  "pay_text": "Your pattern is free. For {price} you also get the aromatherapy direction, essential oil blend, nourishing diet, yoga plan and daily tips. You can come back to them any time with your access code, with no account",
+  "pay_button": "Unlock for {price}",
+  "pay_wait": "Taking you to secure checkout",
+  "pay_error": "Checkout could not start. Please try again later",
+  "have_code": "I already have an access code",
+  "paid_check": "Confirming your payment",
+  "paid_fail": "We could not confirm your payment yet. If you were charged, wait a minute and reload this page, or contact us",
+  "code_title": "Your access code",
+  "code_text": "Keep this code. Enter it on the assessment page any time, on any device, to see your results again",
+  "copy": "Copy code",
+  "copied": "Copied",
+  "view_saved": "View my saved results",
+  "saved_results": "Your saved results",
+  "free_label": "Free",
+  "locked_label": "Included with your access code",
+  "code_empty": "This code has no saved results yet. Take the assessment first, then enter your code on the results page"
+ },
+ "scale": [
+  "Not at all",
+  "Occasionally",
+  "Mild",
+  "Moderate",
+  "Severe",
+  "Extremely severe"
+ ],
+ "questions": [
+  {
+   "text": "When stressed or emotional, I especially crave high-calorie foods"
+  },
+  {
+   "text": "I don't eat especially much, yet I gain weight easily"
+  },
+  {
+   "text": "I love sweets, refined starches, or fried food, and I have soft, plump lower-abdominal fat (a \"spare tire\")"
+  },
+  {
+   "text": "I have a huge appetite, rarely feel full, and strongly prefer rich, fried, or pan-fried foods"
+  },
+  {
+   "text": "I often feel chest tightness, irritability, or anxiety. Women: noticeable pre-menstrual bloating or weight gain"
+  },
+  {
+   "text": "My muscles feel soft, I tire easily, and my limbs feel heavy, especially in the morning"
+  },
+  {
+   "text": "My stools are often loose or sticky, or my body feels heavy and elimination feels sluggish"
+  },
+  {
+   "text": "I often feel hot, crave cold drinks, and have bad breath or frequent constipation"
+  },
+  {
+   "text": "Fat collects mainly around my waist and abdomen, and my sleep quality is often poor"
+  },
+  {
+   "text": "The edges of my tongue show tooth marks, and the coating looks thick and white"
+  },
+  {
+   "text": "My legs swell in the afternoon or evening, and skin pressed by a finger rebounds slowly"
+  },
+  {
+   "text": "My build is sturdy, with firm-feeling fat in the upper abdomen"
+  }
+ ],
+ "patterns": {
+  "liver": {
+   "name": "Liver Qi Stagnation",
+   "short": "Liver Qi",
+   "summary": "Stress and emotion tend to drive your eating and your weight. Tension builds, and food becomes the release",
+   "focus": "Stress hormones and emotional eating",
+   "aroma": {
+    "direction": "Calming, mood-lifting scents that help tension move and settle",
+    "oils": [
+     "Bergamot",
+     "Lavender",
+     "Geranium"
+    ],
+    "usage": "Diffuse for 20 to 30 minutes in the evening, or add a few drops to a warm bath after dilution in a carrier oil",
+    "cautions": "Standard bergamot can make skin sensitive to sunlight. Choose a bergapten-free type or avoid sun on treated skin for 12 hours"
+   },
+   "blend": {
+    "lead": "Bergamot",
+    "lead_drops": 8,
+    "support": "Lavender",
+    "support_drops": 4,
+    "carrier": "12 drops in total in 30 ml of carrier oil, about a 2 percent dilution",
+    "method": "Massage a small amount over the chest, shoulders and upper back once or twice a day",
+    "media": ""
+   },
+   "diet": {
+    "intro": "Favor light, fresh foods that keep digestion moving, and eat at regular times rather than in response to stress",
+    "favor": [
+     "Citrus peel tea",
+     "Radish and leafy greens",
+     "Jasmine or green tea",
+     "Small portions of sour fruit"
+    ],
+    "limit": [
+     "Heavy fried food",
+     "Large late-night meals",
+     "Alcohol",
+     "Sweet snacks eaten under stress"
+    ],
+    "media": ""
+   },
+   "yoga": {
+    "type": "Gentle flow with twists and hip openers",
+    "time": "20 to 30 minutes",
+    "frequency": "3 to 4 times a week",
+    "media": ""
+   },
+   "tips": [
+    "Take a ten-minute walk after your most stressful part of the day",
+    "Pause and breathe slowly for one minute before eating when you feel tense",
+    "Keep a regular bedtime to steady stress and appetite"
+   ]
+  },
+  "spleen": {
+   "name": "Spleen Deficiency",
+   "short": "Spleen",
+   "summary": "Your body turns food into energy slowly, so you tire easily and gain weight without eating much",
+   "focus": "Low metabolism and low muscle mass",
+   "aroma": {
+    "direction": "Warming, gently energizing scents that support digestion and steady energy",
+    "oils": [
+     "Sweet orange",
+     "Roman chamomile",
+     "Cardamom"
+    ],
+    "usage": "Diffuse in the morning, or use a diluted blend on the abdomen with clockwise strokes after meals",
+    "cautions": "Roman chamomile may trigger reactions in people allergic to daisy-family plants"
+   },
+   "blend": {
+    "lead": "Sweet orange",
+    "lead_drops": 9,
+    "support": "Roman chamomile",
+    "support_drops": 3,
+    "carrier": "12 drops in total in 30 ml of carrier oil, about a 2 percent dilution",
+    "method": "Massage the abdomen clockwise for two minutes after the main meal",
+    "media": ""
+   },
+   "diet": {
+    "intro": "Choose warm, cooked, easy-to-digest foods, and build in enough protein to support muscle",
+    "favor": [
+     "Warm porridge and cooked grains",
+     "Yam and pumpkin",
+     "Millet",
+     "Ginger tea",
+     "Eggs, fish or tofu"
+    ],
+    "limit": [
+     "Iced drinks",
+     "Raw salads in large amounts",
+     "Skipped meals",
+     "Sugary drinks"
+    ],
+    "media": ""
+   },
+   "yoga": {
+    "type": "Standing strength poses and core work",
+    "time": "30 minutes",
+    "frequency": "3 times a week",
+    "media": ""
+   },
+   "tips": [
+    "Eat breakfast, and have your largest meal earlier in the day",
+    "Add two short strength sessions a week to protect muscle",
+    "Sit upright for meals and chew slowly"
+   ]
+  },
+  "damp": {
+   "name": "Damp-Phlegm Obstruction",
+   "short": "Damp-Phlegm",
+   "summary": "Heaviness, sluggish digestion and soft fat suggest fluids and sugars are not being cleared well",
+   "focus": "Chronic inflammation and insulin resistance",
+   "aroma": {
+    "direction": "Fresh, drying scents that help the body feel lighter and clearer",
+    "oils": [
+     "Cypress",
+     "Grapefruit",
+     "Juniper berry"
+    ],
+    "usage": "Diffuse during the day, or use a diluted blend on the legs with upward strokes after bathing",
+    "cautions": "Avoid juniper berry during pregnancy. Cold-pressed grapefruit can make skin sensitive to sunlight"
+   },
+   "blend": {
+    "lead": "Cypress",
+    "lead_drops": 8,
+    "support": "Grapefruit",
+    "support_drops": 4,
+    "carrier": "12 drops in total in 30 ml of carrier oil, about a 2 percent dilution",
+    "method": "Massage the legs and abdomen with upward strokes once a day, in the evening",
+    "media": ""
+   },
+   "diet": {
+    "intro": "Keep meals simple and light, and cut back on foods that are sweet, greasy or refined",
+    "favor": [
+     "Barley",
+     "Winter melon",
+     "Green vegetables",
+     "Beans and lentils",
+     "Warm herbal tea"
+    ],
+    "limit": [
+     "Sweets and sweet drinks",
+     "Fried food",
+     "White bread and refined starch",
+     "Dairy-heavy desserts"
+    ],
+    "media": ""
+   },
+   "yoga": {
+    "type": "Dynamic flow that raises the heart rate gently",
+    "time": "30 to 40 minutes",
+    "frequency": "4 times a week",
+    "media": ""
+   },
+   "tips": [
+    "Walk for 15 minutes after meals",
+    "Swap one sweet drink a day for water or unsweetened tea",
+    "Raise your legs against a wall for five minutes in the evening if they swell"
+   ]
+  },
+  "heat": {
+   "name": "Stomach Heat with Damp Obstruction",
+   "short": "Stomach Heat",
+   "summary": "A strong appetite and a taste for rich food point to excess heat in the digestion, which is an excess pattern",
+   "focus": "Excess appetite",
+   "aroma": {
+    "direction": "Cooling, clarifying scents that settle appetite and calm the digestion",
+    "oils": [
+     "Peppermint",
+     "Lavender",
+     "Lemon balm"
+    ],
+    "usage": "Inhale from a tissue before meals, or diffuse in the afternoon when cravings rise",
+    "cautions": "Do not use peppermint on or near the face of young children. Keep it away from eyes"
+   },
+   "blend": {
+    "lead": "Peppermint",
+    "lead_drops": 6,
+    "support": "Lavender",
+    "support_drops": 3,
+    "carrier": "9 drops in total in 30 ml of carrier oil, about a 1.5 percent dilution",
+    "method": "Apply a small amount to the upper abdomen and the back of the neck once a day",
+    "media": ""
+   },
+   "diet": {
+    "intro": "Favor cooling, light foods and slow eating, and make rich food an occasional choice",
+    "favor": [
+     "Mung beans",
+     "Cucumber",
+     "Pear",
+     "Leafy greens",
+     "Barley or chrysanthemum tea"
+    ],
+    "limit": [
+     "Fried and pan-fried food",
+     "Very spicy dishes",
+     "Alcohol",
+     "Large late meals"
+    ],
+    "media": ""
+   },
+   "yoga": {
+    "type": "Cooling, slow-paced poses with long exhales",
+    "time": "25 to 30 minutes",
+    "frequency": "3 to 4 times a week",
+    "media": ""
+   },
+   "tips": [
+    "Start meals with soup or vegetables to slow your pace",
+    "Put your fork down between bites",
+    "Drink a glass of water when a craving hits, then wait ten minutes"
+   ]
+  }
+ }
+}

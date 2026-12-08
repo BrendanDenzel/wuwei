@@ -1,0 +1,16 @@
+name = "wuwei-api"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Your GitHub Pages address with no slash at the end, for example https://yourname.github.io/yourrepo
+SITE_URL = "https://brendandenzel.github.io/wuwei"
+# Websites allowed to talk to this backend. Only the part before the first slash, for example https://yourname.github.io
+ALLOWED_ORIGINS = "https://brendandenzel.github.io"
+# Optional, for emailing codes. Leave MAIL_FROM empty until you own a domain
+MAIL_FROM = "Wuwei <onboarding@resend.dev>"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "wuwei"
+database_id = "3162b34e-342f-451f-b929-09fb7f28301f"

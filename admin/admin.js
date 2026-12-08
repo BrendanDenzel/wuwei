@@ -38,11 +38,24 @@
   }
   var getDoc = function (k) { return api('/api/admin/doc?key=' + encodeURIComponent(k)).then(function (d) { return d.json; }); };
   var putDoc = function (k, v) { return api('/api/admin/doc', 'PUT', { key: k, json: v }); };
-  function flash(msg, bad) { var s = $('saveState'); s.textContent = msg; s.style.color = bad ? '#ffb4a8' : '#b8e0b8'; setTimeout(function () { if (s.textContent === msg) s.textContent = ''; }, 3500); }
+  function flash(msg, bad) { var s = $('saveState'); s.textContent = msg; s.style.color = bad ? '#9b2c2c' : '#2f6b3a'; setTimeout(function () { if (s.textContent === msg) s.textContent = ''; }, 3500); }
   function get(o, path) { return path.split('.').reduce(function (a, k) { return a == null ? a : a[k]; }, o); }
   function set(o, path, v) { var ks = path.split('.'); for (var i = 0; i < ks.length - 1; i++) { if (o[ks[i]] == null || typeof o[ks[i]] !== 'object') o[ks[i]] = {}; o = o[ks[i]]; } o[ks[ks.length - 1]] = v; }
   function nice(k) { var s = k.replace(/_/g, ' '); return s.charAt(0).toUpperCase() + s.slice(1); }
   function pname(id) { return (get(tx.en, 'patterns.' + id + '.name')) || id; }
+
+  /* Language menu: same behavior as the main site. Remember the choice, close on outside click or Escape */
+  var langMenu = document.querySelector('.lang-menu');
+  if (langMenu) {
+    langMenu.addEventListener('click', function (e) {
+      var a = e.target.closest('a[data-lang]');
+      if (a) { try { localStorage.setItem('wuwei.lang', a.getAttribute('data-lang')); } catch (err) { /* storage blocked */ } }
+    });
+    document.addEventListener('click', function (e) { if (!langMenu.contains(e.target)) langMenu.open = false; });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && langMenu.open) { langMenu.open = false; langMenu.querySelector('summary').focus(); }
+    });
+  }
 
   /* Login */
   $('loginForm').addEventListener('submit', function (e) {
@@ -54,13 +67,13 @@
         token = d.token; try { sessionStorage.setItem('wuwei.admin', token); } catch (x) { /* ignore */ } start();
       }).catch(function () { $('loginMsg').textContent = 'Could not reach the backend. Check the setup guide.'; });
   });
-  function logout() { token = null; try { sessionStorage.removeItem('wuwei.admin'); } catch (x) { /* ignore */ } $('app').hidden = true; $('login').hidden = false; }
+  function logout() { token = null; try { sessionStorage.removeItem('wuwei.admin'); } catch (x) { /* ignore */ } $('app').hidden = true; $('adminTools').hidden = true; $('login').hidden = false; }
   $('logout').addEventListener('click', logout);
   try { token = sessionStorage.getItem('wuwei.admin'); } catch (x) { /* ignore */ }
   if (token && API) start();
 
   function start() {
-    $('login').hidden = true; $('app').hidden = false;
+    $('login').hidden = true; $('app').hidden = false; $('adminTools').hidden = false;
     Promise.all([getDoc('qn:list'), getDoc('settings')]).then(function (r) { qlist = r[0] || []; settings = r[1] || {}; cur = qlist[0] && qlist[0].id; return loadQ(); }).then(render).catch(function () { if (token) flash('Could not load your content. Try signing in again.', true); });
   }
   function loadQ() {

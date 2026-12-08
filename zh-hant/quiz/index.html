@@ -13,8 +13,8 @@
 </script>
 <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Assessment – Wuwei</title>
-<meta name="description" content="Answer twelve questions about the past month to find your primary weight pattern and get a personal guidance plan.">
+<title>評估 – Wuwei</title>
+<meta name="description" content="請回答關於過去一個月的十二個問題，以找出您的主要體重模式，並獲得一份個人化指導計畫。">
 <link rel="canonical" href="https://YOUR-DOMAIN.example/zh-hant/quiz/">
 <link rel="alternate" hreflang="en" href="https://YOUR-DOMAIN.example/en/quiz/">
 <link rel="alternate" hreflang="zh-Hant" href="https://YOUR-DOMAIN.example/zh-hant/quiz/">
@@ -22,8 +22,8 @@
 <link rel="alternate" hreflang="x-default" href="https://YOUR-DOMAIN.example/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wuwei">
-<meta property="og:title" content="Assessment – Wuwei">
-<meta property="og:description" content="Answer twelve questions about the past month to find your primary weight pattern and get a personal guidance plan.">
+<meta property="og:title" content="評估 – Wuwei">
+<meta property="og:description" content="請回答關於過去一個月的十二個問題，以找出您的主要體重模式，並獲得一份個人化指導計畫。">
 <meta property="og:url" content="https://YOUR-DOMAIN.example/zh-hant/quiz/">
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary">
@@ -32,14 +32,14 @@
 <link rel="stylesheet" href="../../assets/css/main.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">跳至內容</a>
 
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="../">Wuwei</a>
     <nav id="site-nav" class="site-nav" aria-label="Main">
-      <a href="./" aria-current="page">Assessment</a>
-      <a href="../contact/">Contact</a>
+      <a href="./" aria-current="page">評估</a>
+      <a href="../contact/">聯絡我們</a>
     </nav>
     <div class="header-tools">
       <details class="lang-menu">
@@ -60,16 +60,16 @@
        data-base="../../content/"
        data-lang="zh-hant"
        data-contact="../contact/"
-       data-error="The assessment could not load. Please refresh the page."
-       data-disclaimer="For self-understanding and lifestyle adjustment only. Not a substitute for medical diagnosis or treatment.">
+       data-error="無法載入評量。請重新整理頁面。"
+       data-disclaimer="僅供自我了解及調整生活方式之用。不能取代醫療診斷或治療。">
 
     <div id="intro">
-      <h1>Assessment</h1>
-      <p class="lead">Twelve statements, one at a time. Rate each one from 0 to 5 based on the past month.</p>
-      <p class="small muted">For self-understanding and lifestyle adjustment only. Not a substitute for medical diagnosis or treatment. Your answers are scored in your browser.</p>
-      <p><button type="button" class="btn" id="start" disabled>Start the assessment</button></p>
+      <h1>評估</h1>
+      <p class="lead">共有十二項陳述，請逐一回答。請根據過去一個月的情況，針對每項陳述給予 0 到 5 分的評分。</p>
+      <p class="small muted">僅供自我了解及調整生活方式之用。不能取代醫療診斷或治療。您的答案將在瀏覽器中進行評分。</p>
+      <p><button type="button" class="btn" id="start" disabled>開始評估</button></p>
       <p class="error" id="quiz-error" role="alert"></p>
-      <noscript><p class="error">This assessment needs JavaScript. Please turn it on and reload the page.</p></noscript>
+      <noscript><p class="error">此評估需要 JavaScript。請啟用 JavaScript 並重新載入頁面。</p></noscript>
     </div>
 
     <form id="stage" hidden novalidate></form>
@@ -82,13 +82,13 @@
     <div class="wrap footer-grid">
       <div>
         <a class="brand" href="../">Wuwei</a>
-        <p class="disclaimer">For self-understanding and lifestyle adjustment only. Not a substitute for medical diagnosis or treatment.</p>
+        <p class="disclaimer">僅供自我了解及調整生活方式之用。不能取代醫療診斷或治療。</p>
       </div>
       <nav aria-label="Legal">
-      <a href="../privacy/">Privacy</a>
-      <a href="../terms/">Terms</a>
-      <a href="../contact/">Contact</a>
-      <button type="button" class="link-btn" data-cookie-settings>Cookie settings</button>
+      <a href="../privacy/">隱私權</a>
+      <a href="../terms/">條款</a>
+      <a href="../contact/">聯絡我們</a>
+      <button type="button" class="link-btn" data-cookie-settings>Cookie 設定</button>
     </nav>
     </div>
   </div>
@@ -100,12 +100,12 @@
 <div class="consent" id="consent" role="dialog" aria-labelledby="consent-title" aria-describedby="consent-text" hidden>
   <div class="wrap consent-in">
     <div>
-      <p class="consent-title" id="consent-title">Cookies and storage</p>
-      <p id="consent-text">Only essential storage is used unless you accept. Accepting allows anonymous statistics. <a href="../privacy/">Read the privacy policy</a></p>
+      <p class="consent-title" id="consent-title">Cookie 與儲存空間</p>
+      <p id="consent-text">除非您同意，否則僅會使用必要的儲存空間。同意後將允許進行匿名統計。<a href="../privacy/">閱讀隱私權政策</a></p>
     </div>
     <div class="consent-actions">
-      <button type="button" class="btn" data-consent="all">Accept</button>
-      <button type="button" class="btn btn-alt" data-consent="essential">Decline</button>
+      <button type="button" class="btn" data-consent="all">接受</button>
+      <button type="button" class="btn btn-alt" data-consent="essential">下降</button>
     </div>
   </div>
 </div>

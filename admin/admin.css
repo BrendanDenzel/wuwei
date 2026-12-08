@@ -1,9 +1,11 @@
 [hidden] { display: none !important; }
 .adm { background: var(--surface); min-height: 100vh; }
-.adm-login { display: grid; place-items: center; min-height: 100vh; padding: 1rem; }
+.adm-login { display: grid; place-items: center; min-height: calc(100vh - 4.25rem); padding: 1rem; }
 .adm-card { background: var(--bg); padding: 2rem; border-radius: 12px; width: min(26rem, 100%); box-shadow: 0 6px 30px rgba(42,32,26,.1); }
-.adm-top { display: flex; align-items: center; gap: 1rem; justify-content: space-between; padding: .75rem 1.25rem; background: var(--ink); color: var(--bg); position: sticky; top: 0; z-index: 20; }
-.adm-top .btn { min-height: 2.25rem; padding: 0 1rem; }
+.adm .site-header { border-bottom: 1px solid var(--line); }
+.adm-tools { display: inline-flex; align-items: center; gap: .75rem; }
+.adm-tools .btn { min-height: 2.25rem; padding: 0 1rem; }
+#saveState { color: var(--ink-soft); }
 .adm-body { display: grid; grid-template-columns: 1fr; }
 .adm-nav { display: flex; gap: .5rem; overflow-x: auto; padding: .75rem; background: var(--bg); border-bottom: 1px solid var(--line); }
 .adm-nav button { flex: none; display: flex; align-items: center; gap: .6rem; min-height: 3rem; padding: 0 1rem; border: 0; border-radius: 10px; background: transparent; font: inherit; font-weight: 700; color: var(--ink); cursor: pointer; text-align: left; }
@@ -11,7 +13,7 @@
 .adm-nav button[aria-current] { background: var(--c-soft); box-shadow: inset 4px 0 0 var(--c); }
 .adm-main { padding: 1rem; max-width: 62rem; width: 100%; }
 @media (min-width: 56rem) {
-  .adm-body { grid-template-columns: 15rem 1fr; min-height: calc(100vh - 3.5rem); }
+  .adm-body { grid-template-columns: 15rem 1fr; min-height: calc(100vh - 4.25rem); }
   .adm-nav { flex-direction: column; overflow: visible; border-bottom: 0; border-right: 1px solid var(--line); padding: 1rem; }
   .adm-main { padding: 2rem; }
 }

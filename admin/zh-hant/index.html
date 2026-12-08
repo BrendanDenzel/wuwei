@@ -1,0 +1,51 @@
+<!-- TODO: translate the visible text in this file. Keep the code and attributes as they are. -->
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Site manager – Wuwei</title>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/main.css">
+<link rel="stylesheet" href="../admin.css">
+</head>
+<body class="adm">
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="./">Wuwei site manager</a>
+    <div class="header-tools">
+      <span id="adminTools" class="adm-tools" hidden><span id="saveState" class="small" role="status"></span><button class="btn btn-alt" id="logout" type="button">Sign out</button></span>
+      <details class="lang-menu">
+        <summary aria-label="Language"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>繁體中文</span></summary>
+        <ul>
+          <li><a lang="en" hreflang="en" href="../en/" data-lang="en">English</a></li>
+          <li><a lang="zh-Hant" hreflang="zh-Hant" href="../zh-hant/" data-lang="zh-hant" aria-current="true">繁體中文</a></li>
+          <li><a lang="zh-Hans" hreflang="zh-Hans" href="../zh-hans/" data-lang="zh-hans">简体中文</a></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</header>
+
+<div id="login" class="adm-login">
+  <form id="loginForm" class="adm-card" novalidate>
+    <h1>Site manager</h1>
+    <p class="muted">Sign in to change your questions, advice, prices and access codes.</p>
+    <div class="field"><label for="u">Username</label><input class="input" id="u" autocomplete="username"></div>
+    <div class="field"><label for="p">Password</label><input class="input" id="p" type="password" autocomplete="current-password"></div>
+    <p class="error" id="loginMsg" role="alert"></p>
+    <button class="btn" type="submit">Sign in</button>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <div class="adm-body">
+    <nav class="adm-nav" id="nav" aria-label="Sections"></nav>
+    <main class="adm-main" id="main"></main>
+  </div>
+</div>
+<script src="../../assets/js/config.js"></script>
+<script src="../admin.js"></script>
+</body>
+</html>
